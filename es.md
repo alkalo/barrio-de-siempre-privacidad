@@ -5,7 +5,7 @@ lang: es
 
 # Política de privacidad de «Barrio de Siempre»
 
-Última actualización: 25-11-2026 · [English version](en.html)
+Última actualización: 03-12-2026 · [English version](en.html)
 
 «Barrio de Siempre» es un juego de puzle para móviles Android. Esta política explica, en palabras sencillas, qué datos usa el juego, para qué y cómo puede usted borrarlos.
 
@@ -49,7 +49,7 @@ Solo con **Google** (Firebase), que trata los datos por nuestra cuenta como enca
 
 Puede retirar el permiso, consultar, borrar u oponerse al uso de sus datos cuando quiera:
 
-1. **Desde el juego (inmediato):** **Ajustes → Privacidad → «Dejar de compartir y borrar mis datos»**. El juego deja de enviar datos, borra la copia local y pide a Firebase que borre los datos asociados a su instalación.
+1. **Desde el juego (inmediato):** **Ajustes → Privacidad → «Dejar de compartir y borrar mis datos»**. El juego deja de enviar datos, borra la copia local y reinicia el identificador de Firebase en su móvil. Los datos ya enviados no se borran con este botón: se borran solos pasado el plazo indicado arriba, o antes si lo pide por correo.
 2. **Por correo:** escriba a **hometownforeverhelp@gmail.com** con el asunto «Borrar mis datos». Como no sabemos quién es usted, indique el **código de jugador** que aparece en **Ajustes → Privacidad**. Respondemos en un plazo máximo de **30 días**.
 3. **Desinstalar el juego** borra la partida guardada en su móvil.
 
