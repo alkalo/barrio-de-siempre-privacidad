@@ -5,7 +5,7 @@ lang: en
 
 # Privacy policy for "Hometown Forever"
 
-Last updated: 25-11-2026 · [Versión en español](es.html)
+Last updated: 03-12-2026 · [Versión en español](es.html)
 
 "Hometown Forever" ("Barrio de Siempre" in Spanish) is a puzzle game for Android phones. This policy explains, in plain words, what data the game uses, why, and how you can delete it.
 
@@ -49,7 +49,7 @@ Only **Google** (Firebase), which processes the data on our behalf as a data pro
 
 You can withdraw consent, access, delete or object to the use of your data at any time:
 
-1. **In the game (immediate):** **Settings → Privacy → "Stop sharing and delete my data"**. The game stops sending data, deletes the local copy and asks Firebase to delete the data linked to your install.
+1. **In the game (immediate):** **Settings → Privacy → "Stop sharing and delete my data"**. The game stops sending data, deletes the local copy and resets the Firebase identifier on your phone. This button does not erase data already sent: that is deleted automatically after the period above, or sooner if you ask by email.
 2. **By email:** write to **hometownforeverhelp@gmail.com** with the subject "Delete my data". Since we don't know who you are, include the **player code** shown in **Settings → Privacy**. We reply within **30 days**.
 3. **Uninstalling the game** deletes the progress saved on your phone.
 
